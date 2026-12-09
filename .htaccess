@@ -1,0 +1,27 @@
+# ----------------------------------------------------------------------
+# Clean URLs: remove the .php extension (Apache mod_rewrite)
+# ----------------------------------------------------------------------
+
+RewriteEngine On
+
+# Prevent MultiViews from interfering with the rewrite rules below
+Options -MultiViews
+
+# 1) Home page -> site root (e.g. /index.php or /index -> /)
+RewriteRule ^index\.php$ / [R=301,L]
+RewriteRule ^index/?$ / [R=301,L]
+
+# 2) Remove trailing slash from non-directory URLs
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{THE_REQUEST} \s/+(.+?)/[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# 3) Redirect any direct .php request to its extensionless URL
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# 4) Internally map extensionless URL to the matching .php file
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.+?)/?$ $1.php [L]
