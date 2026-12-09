@@ -11,8 +11,8 @@
 									<p>al-quis,
 										<br>Daira,
 										<br>UAE</p>
-									<p>01111 111 111, 01111 111 111</p>
-									<p>dubai@myspec.in
+									<p><a href="tel:+97141234567">+971 4 123 4567</a></p>
+									<p><a href="mailto:dubai@myspec.in">dubai@myspec.in</a></p>
 										<!-- <br>www.example.com</p> -->
 								</div>
 							</div>
@@ -27,8 +27,8 @@
 									<p>CSI Complex, 
 										<br>Baker Jn,
 										<br>Kottayam, Kerala</p>
-									<p>+91 944 7114 999</p>
-									<p>uae@myspec.in
+									<p><a href="tel:+919447114999">+91 944 7114 999</a></p>
+									<p><a href="mailto:info@myspec.in">info@myspec.in</a></p>
 										<!-- <br>www.example.com</p> -->
 								</div>
 							</div>
@@ -42,8 +42,8 @@
 									<p>Oxeler Bin Square
 										<br>Seleya Street, Silicon Tower
 										<br>Abu Dhabi, UAE</p>
-									<p>01111 111 111, 01111 1111 111</p>
-									<p>abudhabi@myspec.in
+									<p><a href="tel:+97121234567">+971 2 123 4567</a></p>
+									<p><a href="mailto:abudhabi@myspec.in">abudhabi@myspec.in</a></p>
 										<!-- <br>www.example.com</p> -->
 								</div>
 							</div>
