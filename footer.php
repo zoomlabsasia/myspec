@@ -65,7 +65,7 @@
 					</div>
 				</div>
 			</div>
-			<div class="copyright bg-cat--4">
+			<div class="copyright">
 				<div class="container">
 					<div class="row align-items-center">
 						<div class="col-lg-6">

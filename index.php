@@ -5,27 +5,6 @@ include 'header.php';
 ?>
 		<!-- Start Slider Area -->
 		<div class="slider_area slide_active slider--two">
-			<!-- Start Single Slide -->
-			<div class="slide slide_fixed_height bg_image--9 animation__style01 d-flex align-items-center poss_relative">
-				<div class="container">
-					<div class="row align-items-center">
-						<div class="col-lg-6 col-xl-6 col-md-7 col-sm-8 col-12 offset-sm-4 offset-xl-6 offset-lg-6 offset-md-5">
-
-							<div class="slide_text">
-								<h3>Unbelievable low prices</h3>
-								<h1>GLASSES FOR
-									<br> MEN & WOMEN</h1>
-								<a href="#">Buy Now</a>
-							</div>
-
-							<div class="rotate_titlE">
-								<h2>GET UP TO
-									<span>65%</span> Off</h2>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
 			<!-- End Single Slide -->
 			<!-- Start Single Slide -->
 			<div class="slide slide_fixed_height bg_image--10 animation__style01 d-flex align-items-center poss_relative">
@@ -71,6 +50,27 @@ include 'header.php';
 				</div>
 			</div>
 			<!-- End Single Slide -->
+			 <!-- Start Single Slide -->
+			<div class="slide slide_fixed_height bg_image--9 animation__style01 d-flex align-items-center poss_relative">
+				<div class="container">
+					<div class="row align-items-center">
+						<div class="col-lg-6 col-xl-6 col-md-7 col-sm-8 col-12 offset-sm-4 offset-xl-6 offset-lg-6 offset-md-5">
+
+							<div class="slide_text">
+								<h3>Unbelievable low prices</h3>
+								<h1>GLASSES FOR
+									<br> MEN & WOMEN</h1>
+								<a href="#">Buy Now</a>
+							</div>
+
+							<div class="rotate_titlE">
+								<h2>GET UP TO
+									<span>65%</span> Off</h2>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
 		</div>
 		<!-- End Slider Area -->
 		<!-- Start Product Area -->
